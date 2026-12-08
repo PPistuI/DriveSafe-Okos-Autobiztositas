@@ -1,0 +1,42 @@
+﻿1. dia – DriveSafe
+
+Varga Botond
+A DriveSafe egy webes autóbiztosítási prototípus. Az a célja, hogy az autós egy felületen tudja követni a biztosításait és elindítani a kárbejelentést.
+
+2. dia – Autóbiztosítás és kárügyintézés egy helyen
+
+Varga Botond
+Egy koccanás után nehéz lehet átlátni, milyen adatokat kell megadni, mit kell intézni, és hol tart a bejelentés. A DriveSafe ügyfélfelületén a járművek, a kötvények és a befizetések egy helyen láthatók. Kár esetén az SOS-űrlap végigvezeti az autóst a bejelentésen, a beküldött ügy állapota pedig később is megtekinthető. A felület a megelőzésben is segít. Jelzi az esedékes szervizt, a karbantartásért kapott BiztonságPontokat pedig kedvezményekre lehet beváltani.
+
+3. dia – Eszközök és képernyőtervek
+
+Varga Botond
+A képernyőket Figmában terveztük meg. Az asztali prototípusban a bal oldali menüből érhetők el a járművek, a kötvények és a kárügyek, az SOS gomb pedig a fejlécben van. A mobilos Figma-terven az SOS gomb nagyobb helyet kap, a menü pedig a képernyő aljára kerül. A webprototípus felépítését a HTML adja, a kinézetét a CSS, a kattintásokat és az űrlapok működését pedig a JavaScript kezeli.
+
+4. dia – A rendszer felépítése és az adatmodell
+
+Süli Ádám
+A bemutatott prototípus a böngészőben fut és mintaadatokkal dolgozik. A módosítások oldalfrissítéskor visszaállnak. A tervezett felépítésben a böngészős felület az API-n keresztül kapcsolódik a szerverhez. A szerver kezeli majd a bejelentkezést, a biztosításkötést, a kárügyek feldolgozását és a pontok számítását. Az ügyfelek a saját felületüket használják, a kárügyek feldolgozásához pedig külön adminfelület készül.
+
+Papp István
+Az adatbázis tartósan tárolja majd a járművek, a kötvények és a többi adat közötti kapcsolatokat. Egy felhasználóhoz több jármű is tartozhat. A kötvényből látszik, melyik járműhöz melyik biztosítási csomagot választották. A terv szerint a járműhöz kárügyek és karbantartások, a kötvényhez befizetések kapcsolódhatnak. A pontokat és a beváltott jutalmakat a felhasználóhoz kötjük.
+
+5. dia – Csapatmunka és előadói sorrend
+
+Papp István
+Botond feladata a frontend, vagyis a felület, a Figma-tervek és a webdemó. Ádámhoz tartozik a backend és a kárügy feldolgozásának terve. Az adatbázis és a dokumentáció az én részem. A GitHub-munkamenet terve szerint minden funkció külön ágon készül, és pull requesten keresztül kerül a közös kódba. A feladatok állapotát Jira- vagy Trello-táblán követjük.
+
+6. dia – Egy kárbejelentés élőben
+
+Varga Botond
+A böngészőben megnyitott index.html fájlban először hozzáadok egy Toyota Corollát a DS-123 rendszámmal. Mentés után az új autó megjelenik a járműlistában. A kötvény részleteinél meg tudom nézni a hozzá tartozó mintakötvényt és a választott csomag adatait.
+
+Ezután megnyitom az SOS-űrlapot, kiválasztom a Toyotát, és helyszínként megadom a Tesztparkolót. A prototípus a fotócsatolást szimulálja. Beküldés után az új bejelentés megjelenik a kárügyek listájában, és az állapota „Elbírálás alatt”.
+
+7. dia – Jelenlegi állapot és vizsgacél
+
+Süli Ádám
+A prototípusban már kipróbálható a jármű hozzáadása, a mintakötvény megnyitása és az SOS-bejelentés. A karbantartás igazolása és a kuponbeváltás is működik a mintaadatokkal. A vizsgáig a bejelentkezésen, a tartós mentésen és a valódi fotófeltöltésen kell dolgozni. A cél, hogy az ügyfél frissítés után is megtalálja ugyanazt a kárügyet, és az adminfelületen fel lehessen dolgozni a bejelentést. A tényleges biztosításkötés is a hátralévő feladatok között van.
+
+Papp István
+A vizsgáig az adatbázis-diagramon rögzítjük a táblák kapcsolatait, az API-leírásban pedig leírjuk, hogyan kommunikál egymással a felület és a szerver. A fő műveleteket API-tesztekkel ellenőrizzük, az SOS-folyamatot pedig mobilon is kipróbáljuk.
